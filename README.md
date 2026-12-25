@@ -1,22 +1,25 @@
 # Rocket League Team Manager
 
-A browser dashboard for managing a Rocket League roster, schedule, match records, and league standings.
+A browser-based dashboard for managing a Rocket League team's roster, schedule, match records and league standings.
 
-## Use It Locally
+## Features
+- Team and roster management
+- Match scheduling and records
+- League standings
+- Browser-based persistence
+- JSON backup import and export
 
-Open `index.html` in a browser or run it with a local server such as the VS Code Live Server extension.
+## Technology
+HTML, CSS and JavaScript. The repository also includes a spreadsheet and example backup-related data files.
 
-The dashboard saves data in the browser automatically. Use `Export backup` to download a local JSON backup, and `Import backup` to restore it.
+## Run locally
+Open `index.html` in a browser or serve the repository using a local development server such as VS Code Live Server.
 
-## Publish With GitHub Pages
+## Deployment
+GitHub Pages can serve the static application. In repository Settings > Pages, choose deployment from the main branch and root folder.
 
-1. Create a new GitHub repository named `rocket-league-dashboard`.
-2. Push these files to the repository.
-3. In GitHub, go to `Settings` -> `Pages`.
-4. Set source to `Deploy from a branch`.
-5. Choose branch `main` and folder `/root`.
-6. Open the GitHub Pages URL from your phone, laptop, or PC.
+## Data storage
+Data is stored in the browser. GitHub Pages hosting does not provide automatic cross-device synchronization. Use backup import/export to transfer data, and avoid publishing private team information.
 
-## Data Sync Note
-
-GitHub Pages can host the dashboard everywhere, but it does not automatically sync browser data between devices. For now, use backup import/export to move data between devices. For true live sync, connect the dashboard to a cloud database such as Supabase or Firebase.
+## Development status
+Personal dashboard project demonstrating frontend development and structured data workflows. Runtime behavior has not been independently verified.
